@@ -58,6 +58,7 @@ Repository = "https://github.com/Starlitnightly/omicclaw"
 
 
 [project.scripts]
+omicos-oss = "omicos_oss.__main__:main"
 omicclaw = "omicclaw.cli:main"
 
 [tool.setuptools]
@@ -73,6 +74,7 @@ packages = [
   "omicclaw.server.common.fbs",
   "omicclaw.server.common.fbs.NetEncoding",
   "omicclaw.server.data_adaptor",
+  "omicos_oss",
 ]
 
 [tool.setuptools.package-dir]
